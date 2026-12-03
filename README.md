@@ -4,7 +4,7 @@
 
 <h1>Halo Dashboard</h1>
 
-<p>Halo 서비스 운영을 위한 관리자 웹<br/>사용자 · 신고 · 서버 상태 · 로그 · 자동화</p>
+<p>Halo 서비스 운영을 위한 관리자 대시보드<br/>사용자 · 신고 · 서버 상태 · 로그 · 자동화</p>
 
 <p>
 <img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" /> <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" /> <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" /> <img src="https://img.shields.io/badge/License-Apache_2.0-0969da?style=flat-square" alt="License Apache 2.0" />
